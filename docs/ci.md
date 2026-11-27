@@ -16,7 +16,11 @@ Ubuntu ailesi `ubuntu-24.04` olarak seçilmiştir; `ubuntu-latest` geçişi bu i
 
 Token yetkisi `contents: read`; checkout kimlik bilgisini kalıcı bırakmaz. İş akışı üretim imzası, lisans anahtarı veya müşteri verisi almaz. Sürüm güncellerken resmî release notu, commit ve Node/runner uyumunu yeniden doğrulayın, ardından tam workflow'u geçirin.
 
-## Çıktı
+## Yayımlanmış demo
+
+[BarberBook Demo 1.1.3](https://github.com/sevketsekerciler63/barberbook/releases/tag/demo-v1.1.3) sayfasında iki debug APK ve SHA256SUMS.txt bulunur. GitHub Releases üzerinden indirilen bu dosyalar Actions saklama süresinden bağımsızdır.
+
+## İş akışı çıktısı
 
 Başarılı çalışmanın **Artifacts → barberbook-demo-debug** ZIP'i 14 gün tutulur:
 

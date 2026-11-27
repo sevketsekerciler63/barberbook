@@ -37,7 +37,7 @@ flutter pub get
 flutter run
 ```
 
-**Hazır APK (süreli):** [GitHub Actions](https://github.com/sevketsekerciler63/barberbook/actions/workflows/ci.yml) her başarılı çalıştırmada `barberbook-demo-debug` adlı bir ZIP üretir: telefon için ARM64, emülatör için x86_64 debug APK ve `SHA256SUMS.txt`. GitHub bu dosyaları **yalnızca 14 gün** saklar. Son çalıştırma 14 günden eskiyse indirilecek dosya görünmez; o durumda yukarıdaki komutlarla kendiniz derleyin. [İndirme ve dosya doğrulama](docs/ci.md).
+**[BarberBook Demo 1.1.3 için APK indir](https://github.com/sevketsekerciler63/barberbook/releases/tag/demo-v1.1.3)** · ARM64 Android telefon için `app-arm64-v8a-debug.apk`, x86_64 emülatör için `app-x86_64-debug.apk` dosyasını seçin. Sürüm sayfasında her iki APK ve bunların SHA-256 özetleri bulunur. [Dosyayı doğrulama](docs/ci.md).
 
 ## Ne test edildi, ne edilmedi?
 
